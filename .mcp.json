@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "/Users/jonathanhughes/.local/bin/supabase-mcp-itm.sh",
+      "args": ["--project-ref=grebpkcwmurbxorodiyb"]
+    },
+    "github": {
+      "command": "/Users/jonathanhughes/.local/bin/github-mcp-itm.sh",
+      "args": []
+    }
+  }
+}
